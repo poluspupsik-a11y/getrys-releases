@@ -1,0 +1,20 @@
+{
+  "version": "1.5",
+  "seq": 1,
+  "notes": "Getrys 1.5: auto-update wrapper. Overlay and Melonity patches will arrive automatically.",
+  "files": [
+    {
+      "name": "overlay",
+      "sha256": "37c7c9a6575c978f142ad756618ebf6bbe8760b239e55336c0b2c8bf268ec0a3",
+      "size": 10949120,
+      "patches": []
+    },
+    {
+      "name": "mapper",
+      "sha256": "4dd8f11891479ec5ff409fd4547b78bbea70029b8348fe104829eaa43b19187c",
+      "size": 292474368,
+      "patches": []
+    }
+  ],
+  "sig": "FqC2vXL1wMIsrfUQ2SuJuh-oVdU0EuD3YrTab0AttTGT1z_-FcGiKTlCKxonEnCkSaSrzAXDy7z8KMqeypyKJA"
+}
