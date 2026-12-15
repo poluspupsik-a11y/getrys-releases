@@ -1,7 +1,7 @@
 {
-  "version": "1.5",
-  "seq": 1,
-  "notes": "Getrys 1.5: auto-update wrapper. Overlay and Melonity patches will arrive automatically.",
+  "version": "1.6",
+  "seq": 2,
+  "notes": "Getrys 1.6: Melonity mapper fix for Dota 7034 (vendor build).",
   "files": [
     {
       "name": "overlay",
@@ -11,10 +11,29 @@
     },
     {
       "name": "mapper",
-      "sha256": "4dd8f11891479ec5ff409fd4547b78bbea70029b8348fe104829eaa43b19187c",
+      "sha256": "b52a1297f32cbc84f87f4ba6de7279428c3422a834032b4f8bdd1c0eecc7b15e",
       "size": 292474368,
-      "patches": []
+      "patches": [
+        {
+          "from_sha256": "4dd8f11891479ec5ff409fd4547b78bbea70029b8348fe104829eaa43b19187c",
+          "url": "patch-mapper-4dd8f1189147.gpatch",
+          "sha256": "dd5437c21ab8ab12f8a099f0577a9cadc3e6eab6e34351c1cd1d0fe73119dfff",
+          "size": 550
+        },
+        {
+          "from_sha256": "77ed87d7462080560c525677b8430c29494799fc37ca9b8f04080188c92d34ad",
+          "url": "patch-mapper-77ed87d74620.gpatch",
+          "sha256": "dc2fdcf612c1d90c11f71acfb4ac5c50a437b44b137ac1230517427153c09f71",
+          "size": 755
+        },
+        {
+          "from_sha256": "d9f2505fe9e94e7e7e4a6d3d607447c767571a9e18b54b0299282e4a2b3821b8",
+          "url": "patch-mapper-d9f2505fe9e9.gpatch",
+          "sha256": "7654102fb281bcba899a8733f1004a1a793390680d962f1a84815970aba6f47c",
+          "size": 758
+        }
+      ]
     }
   ],
-  "sig": "FqC2vXL1wMIsrfUQ2SuJuh-oVdU0EuD3YrTab0AttTGT1z_-FcGiKTlCKxonEnCkSaSrzAXDy7z8KMqeypyKJA"
+  "sig": "NwdwFYKvSROvP9_JdkYULnw9r7Unj4EtCqoz_kkbGhDNfjaCBfhvXgygPaw03d2mx1LuWmSlEHBJMPbrZSSLqg"
 }
