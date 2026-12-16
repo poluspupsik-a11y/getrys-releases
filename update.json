@@ -1,39 +1,52 @@
 {
-  "version": "1.6",
-  "seq": 2,
-  "notes": "Getrys 1.6: Melonity mapper fix for Dota 7034 (vendor build).",
+  "version": "1.7",
+  "seq": 3,
+  "notes": "Getrys 1.7: Dota 7035 fix — overlay GetItemSchema signature and Melonity vendor DLL 95807272.",
   "files": [
     {
       "name": "overlay",
-      "sha256": "37c7c9a6575c978f142ad756618ebf6bbe8760b239e55336c0b2c8bf268ec0a3",
+      "sha256": "de25d356362a5e7b4780965f0f7fac3cfa6d08454555cf0d21d63e3a3999f000",
       "size": 10949120,
-      "patches": []
+      "patches": [
+        {
+          "from_sha256": "37c7c9a6575c978f142ad756618ebf6bbe8760b239e55336c0b2c8bf268ec0a3",
+          "url": "patch-overlay-37c7c9a6575c.gpatch",
+          "sha256": "a38ccb23dd1787955941777d131e553a2f11d441afa0c3c8c8dff604a4abe470",
+          "size": 49
+        }
+      ]
     },
     {
       "name": "mapper",
-      "sha256": "b52a1297f32cbc84f87f4ba6de7279428c3422a834032b4f8bdd1c0eecc7b15e",
+      "sha256": "958072725ca6770a65a3e6195e1ebdf31ebdaa96179895820f094480e971943f",
       "size": 292474368,
       "patches": [
         {
+          "from_sha256": "b52a1297f32cbc84f87f4ba6de7279428c3422a834032b4f8bdd1c0eecc7b15e",
+          "url": "patch-mapper-b52a1297f32c.gpatch",
+          "sha256": "274c0818e0d80ff6e9449a7e1db885191a72bc7f10c8a38302681bb67b181665",
+          "size": 76
+        },
+        {
           "from_sha256": "4dd8f11891479ec5ff409fd4547b78bbea70029b8348fe104829eaa43b19187c",
           "url": "patch-mapper-4dd8f1189147.gpatch",
-          "sha256": "dd5437c21ab8ab12f8a099f0577a9cadc3e6eab6e34351c1cd1d0fe73119dfff",
-          "size": 550
+          "sha256": "6bc95a960472c17dca655cbbb89a8bd38e75f83fa26f464d64d7765bf3c20e7e",
+          "size": 590
         },
         {
           "from_sha256": "77ed87d7462080560c525677b8430c29494799fc37ca9b8f04080188c92d34ad",
           "url": "patch-mapper-77ed87d74620.gpatch",
-          "sha256": "dc2fdcf612c1d90c11f71acfb4ac5c50a437b44b137ac1230517427153c09f71",
+          "sha256": "f78a7e3e86caba8589698ccf8ef2ce69db40eb9a3b9b87bd59f15bfd316778cf",
           "size": 755
         },
         {
           "from_sha256": "d9f2505fe9e94e7e7e4a6d3d607447c767571a9e18b54b0299282e4a2b3821b8",
           "url": "patch-mapper-d9f2505fe9e9.gpatch",
-          "sha256": "7654102fb281bcba899a8733f1004a1a793390680d962f1a84815970aba6f47c",
+          "sha256": "db57a29bab14ad0ed5ba04fd085b27bf0f997e4af6c8ef2d72cd29a7013a7f90",
           "size": 758
         }
       ]
     }
   ],
-  "sig": "NwdwFYKvSROvP9_JdkYULnw9r7Unj4EtCqoz_kkbGhDNfjaCBfhvXgygPaw03d2mx1LuWmSlEHBJMPbrZSSLqg"
+  "sig": "8bDNdm2aPjRmAwAfCpGnaVWiwE4xyD-Ugohh1vGnDI_aY9uhHHyFdm9JsU6OF2ZRr4dPqbuHGqk06k5jmxH5tQ"
 }
